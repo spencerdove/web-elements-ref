@@ -1,0 +1,1792 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Web Elements Reference</title>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<!-- Hamburger (mobile) -->
+<button class="hamburger" aria-label="Toggle sidebar">
+  <span></span><span></span><span></span>
+</button>
+<div class="sidebar-overlay"></div>
+
+<!-- Sidebar -->
+<aside class="sidebar">
+  <div class="sidebar-header">
+    <h1>Web Elements</h1>
+    <p>Interactive UI Reference</p>
+  </div>
+  <nav class="sidebar-nav">
+    <div class="sidebar-category" data-cat="layout">
+      <div class="sidebar-category-title">Layout &amp; Structure</div>
+      <ul class="sidebar-links">
+        <li><a href="#header-hero">Header / Hero</a></li>
+        <li><a href="#footer">Footer</a></li>
+        <li><a href="#sidebar-demo">Sidebar</a></li>
+        <li><a href="#grid-layout">Grid / Columns</a></li>
+        <li><a href="#card">Card</a></li>
+        <li><a href="#modal">Modal / Dialog</a></li>
+        <li><a href="#drawer">Drawer</a></li>
+        <li><a href="#divider">Divider / Separator</a></li>
+        <li><a href="#container">Container / Wrapper</a></li>
+        <li><a href="#sticky">Sticky Elements</a></li>
+      </ul>
+    </div>
+    <div class="sidebar-category" data-cat="navigation">
+      <div class="sidebar-category-title">Navigation</div>
+      <ul class="sidebar-links">
+        <li><a href="#navbar">Navbar</a></li>
+        <li><a href="#breadcrumbs">Breadcrumbs</a></li>
+        <li><a href="#tabs">Tabs</a></li>
+        <li><a href="#pagination">Pagination</a></li>
+        <li><a href="#hamburger-menu">Hamburger Menu</a></li>
+        <li><a href="#dropdown-menu">Dropdown Menu</a></li>
+        <li><a href="#mega-menu">Mega Menu</a></li>
+        <li><a href="#back-to-top">Back to Top</a></li>
+        <li><a href="#stepper">Stepper / Wizard</a></li>
+      </ul>
+    </div>
+    <div class="sidebar-category" data-cat="forms">
+      <div class="sidebar-category-title">Forms &amp; Inputs</div>
+      <ul class="sidebar-links">
+        <li><a href="#text-input">Text Input</a></li>
+        <li><a href="#textarea">Textarea</a></li>
+        <li><a href="#select">Select / Dropdown</a></li>
+        <li><a href="#checkbox">Checkbox</a></li>
+        <li><a href="#radio">Radio Button</a></li>
+        <li><a href="#toggle">Toggle / Switch</a></li>
+        <li><a href="#slider">Slider / Range</a></li>
+        <li><a href="#date-picker">Date Picker</a></li>
+        <li><a href="#file-upload">File Upload</a></li>
+        <li><a href="#search-bar">Search Bar</a></li>
+        <li><a href="#form-validation">Validation States</a></li>
+        <li><a href="#button-variants">Button Variants</a></li>
+      </ul>
+    </div>
+    <div class="sidebar-category" data-cat="data">
+      <div class="sidebar-category-title">Data Display</div>
+      <ul class="sidebar-links">
+        <li><a href="#table">Table</a></li>
+        <li><a href="#list">List</a></li>
+        <li><a href="#badge-tag-chip">Badge / Tag / Chip</a></li>
+        <li><a href="#avatar">Avatar</a></li>
+        <li><a href="#stat-card">Stat Card / KPI</a></li>
+        <li><a href="#timeline">Timeline</a></li>
+        <li><a href="#accordion">Accordion</a></li>
+        <li><a href="#carousel">Carousel</a></li>
+        <li><a href="#image-gallery">Image Gallery</a></li>
+        <li><a href="#code-block">Code Block</a></li>
+        <li><a href="#blockquote-callout">Blockquote / Callout</a></li>
+      </ul>
+    </div>
+    <div class="sidebar-category" data-cat="feedback">
+      <div class="sidebar-category-title">Feedback &amp; Status</div>
+      <ul class="sidebar-links">
+        <li><a href="#toast">Toast / Snackbar</a></li>
+        <li><a href="#alert-banner">Alert / Banner</a></li>
+        <li><a href="#progress-bar">Progress Bar</a></li>
+        <li><a href="#spinner">Loading Spinner</a></li>
+        <li><a href="#skeleton">Skeleton Screen</a></li>
+        <li><a href="#tooltip">Tooltip</a></li>
+        <li><a href="#popover">Popover</a></li>
+        <li><a href="#empty-state">Empty State</a></li>
+        <li><a href="#error-404">Error Page (404)</a></li>
+        <li><a href="#confirmation-dialog">Confirmation Dialog</a></li>
+      </ul>
+    </div>
+    <div class="sidebar-category" data-cat="dynamic">
+      <div class="sidebar-category-title">Dynamic / Interactive</div>
+      <ul class="sidebar-links">
+        <li><a href="#hover-states">Hover States</a></li>
+        <li><a href="#click-effects">Click Effects</a></li>
+        <li><a href="#transitions">Transitions</a></li>
+        <li><a href="#scroll-animations">Scroll Animations</a></li>
+        <li><a href="#drag-drop">Drag and Drop</a></li>
+        <li><a href="#infinite-scroll">Infinite Scroll</a></li>
+        <li><a href="#typing-indicator">Typing Indicator</a></li>
+        <li><a href="#counter-animation">Counter Animation</a></li>
+        <li><a href="#parallax">Parallax</a></li>
+        <li><a href="#dark-light-toggle">Dark/Light Toggle</a></li>
+      </ul>
+    </div>
+  </nav>
+</aside>
+
+<!-- Toast container -->
+<div class="toast-container" id="toast-container"></div>
+
+<!-- Main Content -->
+<main class="main">
+  <h1 class="page-title">Web Elements</h1>
+  <p class="page-subtitle">Every common UI element, live and interactive. Click "Copy Snippet" to get a ready-to-use prompt for AI tools.</p>
+
+  <!-- ==========================================
+       LAYOUT & STRUCTURE
+       ========================================== -->
+  <section class="category-section" data-cat="layout">
+    <h2 class="category-heading">Layout &amp; Structure</h2>
+
+    <!-- Header / Hero -->
+    <div class="element-card" id="header-hero">
+      <div class="element-card-header">
+        <h3>Header / Hero Section</h3>
+        <span class="element-badge layout">Layout</span>
+      </div>
+      <div class="element-demo">
+        <div class="demo-hero">
+          <h2>Welcome to the Future</h2>
+          <p>A hero section grabs attention with a bold headline, subtitle, and call-to-action.</p>
+          <button class="cta-btn">Get Started</button>
+        </div>
+      </div>
+      <div class="element-info">
+        <p class="element-desc">A large banner at the top of a page with a headline, supporting text, and a primary call-to-action button. Used as the first thing visitors see on landing pages.</p>
+        <button class="copy-btn" data-snippet="Add a hero section at the top of the page with a large bold headline, a subtitle paragraph below it, and a prominent call-to-action button. Use a gradient or dark background to make it visually striking. Center all content vertically and horizontally.">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></svg>
+          Copy Snippet
+        </button>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <div class="element-card" id="footer">
+      <div class="element-card-header">
+        <h3>Footer</h3>
+        <span class="element-badge layout">Layout</span>
+      </div>
+      <div class="element-demo">
+        <div class="demo-footer">
+          <span>&copy; 2026 Acme Corp. All rights reserved.</span>
+          <div class="demo-footer-links">
+            <a href="#">Privacy</a>
+            <a href="#">Terms</a>
+            <a href="#">Contact</a>
+          </div>
+        </div>
+      </div>
+      <div class="element-info">
+        <p class="element-desc">A footer sits at the bottom of the page and typically contains copyright info, legal links, and secondary navigation. Often spans full width with a darker background.</p>
+        <button class="copy-btn" data-snippet="Add a footer at the bottom of the page with a copyright notice on the left and navigation links (Privacy, Terms, Contact) on the right. Use a slightly darker background than the main content. On mobile, stack the items vertically.">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></svg>
+          Copy Snippet
+        </button>
+      </div>
+    </div>
+
+    <!-- Sidebar -->
+    <div class="element-card" id="sidebar-demo">
+      <div class="element-card-header">
+        <h3>Sidebar</h3>
+        <span class="element-badge layout">Layout</span>
+      </div>
+      <div class="element-demo">
+        <div class="demo-sidebar-wrap">
+          <div class="demo-sidebar-panel">
+            <h4>Navigation</h4>
+            <a href="#" class="active-link">Dashboard</a>
+            <a href="#">Projects</a>
+            <a href="#">Analytics</a>
+            <a href="#">Settings</a>
+          </div>
+          <div class="demo-sidebar-content">Main content area. The sidebar provides persistent navigation alongside the primary content.</div>
+        </div>
+      </div>
+      <div class="element-info">
+        <p class="element-desc">A vertical panel fixed to the left (or right) of the page, containing navigation links or tools. Remains visible while the main content scrolls.</p>
+        <button class="copy-btn" data-snippet="Add a fixed sidebar on the left side of the page, approximately 250px wide, with a list of navigation links. The sidebar should have a slightly different background color from the main content. Highlight the currently active link. On mobile, collapse the sidebar behind a hamburger menu.">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></svg>
+          Copy Snippet
+        </button>
+      </div>
+    </div>
+
+    <!-- Grid -->
+    <div class="element-card" id="grid-layout">
+      <div class="element-card-header">
+        <h3>Grid / Column Layout</h3>
+        <span class="element-badge layout">Layout</span>
+      </div>
+      <div class="element-demo">
+        <div class="demo-grid">
+          <div class="demo-grid-item">Column 1</div>
+          <div class="demo-grid-item">Column 2</div>
+          <div class="demo-grid-item">Column 3</div>
+        </div>
+      </div>
+      <div class="element-info">
+        <p class="element-desc">A CSS Grid or flexbox layout that arranges content in equal or custom-width columns. Responsive grids collapse to fewer columns on smaller screens.</p>
+        <button class="copy-btn" data-snippet="Add a responsive grid layout with 3 equal-width columns and a gap between items. On tablet, switch to 2 columns; on mobile, stack to a single column. Use CSS Grid with grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)).">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></svg>
+          Copy Snippet
+        </button>
+      </div>
+    </div>
+
+    <!-- Card -->
+    <div class="element-card" id="card">
+      <div class="element-card-header">
+        <h3>Card</h3>
+        <span class="element-badge layout">Layout</span>
+      </div>
+      <div class="element-demo">
+        <div class="demo-card">
+          <div class="demo-card-img">🏔️</div>
+          <div class="demo-card-body">
+            <h4>Mountain Retreat</h4>
+            <p>A cozy cabin nestled in the peaks with panoramic views.</p>
+            <button>View Details</button>
+          </div>
+        </div>
+      </div>
+      <div class="element-info">
+        <p class="element-desc">A contained unit with an image, title, description, and action button. Cards group related information and are commonly used in grids for listings.</p>
+        <button class="copy-btn" data-snippet="Add a card component with a top image area, a title, a short description paragraph, and an action button at the bottom. Give it a subtle border, rounded corners, and a slight hover elevation effect. The card should have a fixed width or fill its grid cell.">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></svg>
+          Copy Snippet
+        </button>
+      </div>
+    </div>
+
+    <!-- Modal -->
+    <div class="element-card" id="modal">
+      <div class="element-card-header">
+        <h3>Modal / Dialog</h3>
+        <span class="element-badge layout">Layout</span>
+      </div>
+      <div class="element-demo">
+        <button class="trigger-btn" id="modal-open">Open Modal</button>
+      </div>
+      <div class="element-info">
+        <p class="element-desc">A dialog box that appears on top of the page content with a dark backdrop. Contains a title, body content, and action buttons. Closes on backdrop click or X button.</p>
+        <button class="copy-btn" data-snippet="Add a modal dialog that opens centered on screen with a dark backdrop overlay. Clicking the backdrop or an X button closes it. Include a title, body content area, and action buttons (Cancel and Confirm) at the bottom. Animate the modal scaling in when it opens.">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></svg>
+          Copy Snippet
+        </button>
+      </div>
+    </div>
+
+    <!-- Drawer -->
+    <div class="element-card" id="drawer">
+      <div class="element-card-header">
+        <h3>Drawer (Slide-in Panel)</h3>
+        <span class="element-badge layout">Layout</span>
+      </div>
+      <div class="element-demo">
+        <button class="trigger-btn" id="drawer-open">Open Drawer</button>
+      </div>
+      <div class="element-info">
+        <p class="element-desc">A panel that slides in from the edge of the screen (typically right), overlaying the main content. Used for settings, filters, or detailed views without navigating away.</p>
+        <button class="copy-btn" data-snippet="Add a drawer panel that slides in from the right side of the screen. It should have a dark overlay behind it, a close button, a title, and scrollable content. Clicking the overlay or close button slides it back out. Use a smooth CSS transition for the slide animation.">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></svg>
+          Copy Snippet
+        </button>
+      </div>
+    </div>
+
+    <!-- Divider -->
+    <div class="element-card" id="divider">
+      <div class="element-card-header">
+        <h3>Divider / Separator</h3>
+        <span class="element-badge layout">Layout</span>
+      </div>
+      <div class="element-demo">
+        <div class="demo-dividers">
+          <hr class="demo-divider-solid">
+          <hr class="demo-divider-dashed">
+          <div class="demo-divider-text">OR</div>
+        </div>
+      </div>
+      <div class="element-info">
+        <p class="element-desc">Horizontal lines that separate sections of content. Can be solid, dashed, or include centered text. Used to visually break up long pages.</p>
+        <button class="copy-btn" data-snippet="Add horizontal dividers between content sections. Include three variants: a solid thin line, a dashed line, and a divider with centered text (like 'OR') where the line breaks around the text. Use subtle colors that don't dominate the layout.">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></svg>
+          Copy Snippet
+        </button>
+      </div>
+    </div>
+
+    <!-- Container -->
+    <div class="element-card" id="container">
+      <div class="element-card-header">
+        <h3>Container / Wrapper</h3>
+        <span class="element-badge layout">Layout</span>
+      </div>
+      <div class="element-demo">
+        <div class="demo-container-outer">
+          <div class="demo-container-label">Full-width outer container</div>
+          <div class="demo-container-inner">
+            <div class="demo-container-label">Max-width centered inner container</div>
+            Content is constrained and centered within the viewport.
+          </div>
+        </div>
+      </div>
+      <div class="element-info">
+        <p class="element-desc">A wrapper element that constrains content to a maximum width and centers it horizontally. Prevents content from stretching too wide on large screens.</p>
+        <button class="copy-btn" data-snippet="Add a container wrapper that constrains page content to a max-width of 1200px, centers it horizontally with auto margins, and adds horizontal padding. Use it as the main wrapper for body content so nothing stretches edge-to-edge on wide screens.">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></svg>
+          Copy Snippet
+        </button>
+      </div>
+    </div>
+
+    <!-- Sticky -->
+    <div class="element-card" id="sticky">
+      <div class="element-card-header">
+        <h3>Sticky / Fixed Position Elements</h3>
+        <span class="element-badge layout">Layout</span>
+      </div>
+      <div class="element-demo">
+        <div class="demo-sticky-wrap">
+          <div class="demo-sticky-header">📌 Sticky Header — Scroll down to see it stick</div>
+          <div class="demo-sticky-content">
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+            <p>Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+            <p>Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris.</p>
+            <p>Duis aute irure dolor in reprehenderit in voluptate velit esse.</p>
+            <p>Excepteur sint occaecat cupidatat non proident, sunt in culpa.</p>
+            <p>Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit.</p>
+            <p>Neque porro quisquam est qui dolorem ipsum quia dolor sit amet.</p>
+          </div>
+        </div>
+      </div>
+      <div class="element-info">
+        <p class="element-desc">Elements that remain fixed in place while the user scrolls. Sticky positioning keeps an element in its normal flow until a scroll threshold, then fixes it. Used for headers, toolbars, or CTAs.</p>
+        <button class="copy-btn" data-snippet="Add a sticky header element inside a scrollable container. The header should start in its normal position but stick to the top of the container when the user scrolls past it. Use position: sticky with top: 0 and a z-index to keep it above other content.">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></svg>
+          Copy Snippet
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       NAVIGATION
+       ========================================== -->
+  <section class="category-section" data-cat="navigation">
+    <h2 class="category-heading">Navigation</h2>
+
+    <!-- Navbar -->
+    <div class="element-card" id="navbar">
+      <div class="element-card-header">
+        <h3>Navbar</h3>
+        <span class="element-badge navigation">Navigation</span>
+      </div>
+      <div class="element-demo">
+        <div class="demo-navbar">
+          <span class="demo-navbar-logo">Acme</span>
+          <div class="demo-navbar-links">
+            <a href="#">Products</a>
+            <a href="#">Pricing</a>
+            <a href="#">Docs</a>
+          </div>
+          <button class="demo-navbar-cta">Sign Up</button>
+        </div>
+      </div>
+      <div class="element-info">
+        <p class="element-desc">A horizontal bar at the top of the page containing a logo, navigation links, and a primary action button. Usually fixed or sticky so it's always accessible.</p>
+        <button class="copy-btn" data-snippet="Add a top navigation bar with a logo/brand name on the left, horizontal navigation links in the center, and a primary action button (like Sign Up) on the right. Make it sticky so it stays visible when scrolling. On mobile, collapse the links into a hamburger menu.">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></svg>
+          Copy Snippet
+        </button>
+      </div>
+    </div>
+
+    <!-- Breadcrumbs -->
+    <div class="element-card" id="breadcrumbs">
+      <div class="element-card-header">
+        <h3>Breadcrumbs</h3>
+        <span class="element-badge navigation">Navigation</span>
+      </div>
+      <div class="element-demo">
+        <nav class="demo-breadcrumbs">
+          <a href="#">Home</a>
+          <span class="crumb-sep">/</span>
+          <a href="#">Products</a>
+          <span class="crumb-sep">/</span>
+          <a href="#">Electronics</a>
+          <span class="crumb-sep">/</span>
+          <span class="crumb-current">Headphones</span>
+        </nav>
+      </div>
+      <div class="element-info">
+        <p class="element-desc">A trail of links showing the user's location in a site hierarchy. Each level is clickable except the current page. Helps users navigate back up the hierarchy.</p>
+        <button class="copy-btn" data-snippet="Add breadcrumb navigation showing the page hierarchy as a horizontal trail of links separated by '/' or '>' characters. Each level should be clickable except the current (last) item, which is bold and not a link. Place it below the navbar and above the main content.">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></svg>
+          Copy Snippet
+        </button>
+      </div>
+    </div>
+
+    <!-- Tabs -->
+    <div class="element-card" id="tabs">
+      <div class="element-card-header">
+        <h3>Tabs</h3>
+        <span class="element-badge navigation">Navigation</span>
+      </div>
+      <div class="element-demo">
+        <div class="demo-tabs">
+          <div class="demo-tabs-nav">
+            <button class="demo-tab-btn active" data-tab="tab1">Overview</button>
+            <button class="demo-tab-btn" data-tab="tab2">Features</button>
+            <button class="demo-tab-btn" data-tab="tab3">Reviews</button>
+          </div>
+          <div class="demo-tab-panel active" id="tab1">This is the Overview panel. Tabs let users switch between different views within the same context.</div>
+          <div class="demo-tab-panel" id="tab2">Features panel content. Each tab reveals a different content area without a full page load.</div>
+          <div class="demo-tab-panel" id="tab3">Reviews panel content. The active tab is visually highlighted with an underline or background.</div>
+        </div>
+      </div>
+      <div class="element-info">
+        <p class="element-desc">A row of clickable labels that switch between different content panels. Only one panel is visible at a time. The active tab is visually distinguished.</p>
+        <button class="copy-btn" data-snippet="Add a tab navigation component with 3 tabs. Each tab shows a different content panel below it. The active tab should have an underline accent and different text color. Clicking a tab hides the current panel and shows the selected one, with no page reload. Use clean, minimal styling.">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></svg>
+          Copy Snippet
+        </button>
+      </div>
+    </div>
+
+    <!-- Pagination -->
+    <div class="element-card" id="pagination">
+      <div class="element-card-header">
+        <h3>Pagination</h3>
+        <span class="element-badge navigation">Navigation</span>
+      </div>
+      <div class="element-demo">
+        <div class="demo-pagination">
+          <button class="demo-page-btn" disabled>‹</button>
+          <button class="demo-page-btn active" data-page="1">1</button>
+          <button class="demo-page-btn" data-page="2">2</button>
+          <button class="demo-page-btn" data-page="3">3</button>
+          <button class="demo-page-btn" data-page="4">4</button>
+          <button class="demo-page-btn" data-page="5">5</button>
+          <button class="demo-page-btn">›</button>
+        </div>
+      </div>
+      <div class="element-info">
+        <p class="element-desc">Page number buttons with previous/next arrows for navigating through multi-page content. The current page is highlighted. Used for tables, search results, or listings.</p>
+        <button class="copy-btn" data-snippet="Add pagination controls with numbered page buttons, previous/next arrow buttons on each end, and the current page highlighted with an accent color. Disable the previous button on the first page and the next button on the last page. Keep the design compact and clean.">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></svg>
+          Copy Snippet
+        </button>
+      </div>
+    </div>
+
+    <!-- Hamburger menu -->
+    <div class="element-card" id="hamburger-menu">
+      <div class="element-card-header">
+        <h3>Hamburger Menu</h3>
+        <span class="element-badge navigation">Navigation</span>
+      </div>
+      <div class="element-demo">
+        <div class="demo-hamburger-wrap">
+          <button class="demo-hamburger-btn" id="demo-hamburger-btn">
+            <span></span><span></span><span></span>
+          </button>
+          <div class="demo-mobile-menu" id="demo-mobile-menu">
+            <a href="#">Home</a>
+            <a href="#">Products</a>
+            <a href="#">About</a>
+            <a href="#">Contact</a>
+          </div>
+        </div>
+      </div>
+      <div class="element-info">
+        <p class="element-desc">A three-line icon (☰) that toggles a mobile navigation menu. When clicked, the icon animates into an X and a menu panel appears. Standard pattern for responsive navigation.</p>
+        <button class="copy-btn" data-snippet="Add a hamburger menu button with three horizontal lines. When clicked, animate the lines into an X shape and show a dropdown or slide-in menu with navigation links. Clicking again (or clicking outside) closes the menu and reverts the icon. Use this as the mobile navigation pattern.">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></svg>
+          Copy Snippet
+        </button>
+      </div>
+    </div>
+
+    <!-- Dropdown menu -->
+    <div class="element-card" id="dropdown-menu">
+      <div class="element-card-header">
+        <h3>Dropdown Menu</h3>
+        <span class="element-badge navigation">Navigation</span>
+      </div>
+      <div class="element-demo">
+        <div class="demo-dropdown-wrap">
+          <button class="demo-dropdown-trigger" id="dropdown-trigger">Options ▾</button>
+          <div class="demo-dropdown-list" id="dropdown-list">
+            <a href="#">Edit</a>
+            <a href="#">Duplicate</a>
+            <a href="#">Archive</a>
+            <a href="#">Delete</a>
+          </div>
+        </div>
+      </div>
+      <div class="element-info">
+        <p class="element-desc">A button that reveals a floating list of actions or links when clicked. The menu appears directly below the trigger and closes when you click outside or select an item.</p>
+        <button class="copy-btn" data-snippet="Add a dropdown menu triggered by a button. When clicked, a floating panel appears below the button with a list of action items (like Edit, Duplicate, Archive, Delete). Close the dropdown when clicking outside it or selecting an item. Add a subtle box shadow and border to the dropdown panel.">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></svg>
+          Copy Snippet
+        </button>
+      </div>
+    </div>
+
+    <!-- Mega menu -->
+    <div class="element-card" id="mega-menu">
+      <div class="element-card-header">
+        <h3>Mega Menu</h3>
+        <span class="element-badge navigation">Navigation</span>
+      </div>
+      <div class="element-demo">
+        <div class="demo-mega-wrap">
+          <button class="demo-mega-trigger" id="mega-trigger">Products ▾</button>
+          <div class="demo-mega-panel" id="mega-panel">
+            <div class="demo-mega-cols">
+              <div class="demo-mega-col">
+                <h5>Development</h5>
+                <a href="#">APIs</a>
+                <a href="#">SDKs</a>
+                <a href="#">CLI Tools</a>
+              </div>
+              <div class="demo-mega-col">
+                <h5>Analytics</h5>
+                <a href="#">Dashboards</a>
+                <a href="#">Reports</a>
+                <a href="#">Alerts</a>
+              </div>
+              <div class="demo-mega-col">
+                <h5>Resources</h5>
+                <a href="#">Documentation</a>
+                <a href="#">Tutorials</a>
+                <a href="#">Community</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="element-info">
+        <p class="element-desc">A wide dropdown that spans multiple columns, often triggered from a navbar item. Shows categorized links in a grid layout. Common on e-commerce and enterprise sites.</p>
+        <button class="copy-btn" data-snippet="Add a mega menu dropdown that expands from a navigation item into a wide, multi-column panel. Organize links into 3 columns with category headings above each group. The panel should have a subtle shadow and appear below the trigger. Close it when clicking outside.">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></svg>
+          Copy Snippet
+        </button>
+      </div>
+    </div>
+
+    <!-- Back to top -->
+    <div class="element-card" id="back-to-top">
+      <div class="element-card-header">
+        <h3>Back-to-Top Button</h3>
+        <span class="element-badge navigation">Navigation</span>
+      </div>
+      <div class="element-demo">
+        <button class="demo-btt-btn" id="demo-btt">↑</button>
+      </div>
+      <div class="element-info">
+        <p class="element-desc">A floating circular button, typically in the bottom-right corner, that smoothly scrolls the page back to the top when clicked. Appears after scrolling down a certain distance.</p>
+        <button class="copy-btn" data-snippet="Add a back-to-top button that appears as a floating circle in the bottom-right corner of the screen after the user scrolls down 300px. Clicking it smoothly scrolls back to the top. Use a circular shape with an up-arrow icon, a subtle shadow, and hide it when already at the top.">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></svg>
+          Copy Snippet
+        </button>
+      </div>
+    </div>
+
+    <!-- Stepper -->
+    <div class="element-card" id="stepper">
+      <div class="element-card-header">
+        <h3>Stepper / Wizard</h3>
+        <span class="element-badge navigation">Navigation</span>
+      </div>
+      <div class="element-demo">
+        <div class="demo-stepper">
+          <div class="demo-step completed">
+            <div class="demo-step-circle">✓</div>
+            <span>Account</span>
+          </div>
+          <div class="demo-step-line completed"></div>
+          <div class="demo-step current">
+            <div class="demo-step-circle">2</div>
+            <span>Details</span>
+          </div>
+          <div class="demo-step-line"></div>
+          <div class="demo-step">
+            <div class="demo-step-circle">3</div>
+            <span>Confirm</span>
+          </div>
+        </div>
+      </div>
+      <div class="element-info">
+        <p class="element-desc">A horizontal progress indicator showing steps in a multi-step process. Completed steps are highlighted, the current step is emphasized, and future steps are dimmed. Connects steps with lines.</p>
+        <button class="copy-btn" data-snippet="Add a horizontal stepper showing 3 steps in a process (like Account, Details, Confirm). Each step has a numbered circle and label. Completed steps show a checkmark with an accent color. The current step has an outlined accent circle. Connect steps with horizontal lines that fill with color as steps complete.">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></svg>
+          Copy Snippet
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       FORMS & INPUTS
+       ========================================== -->
+  <section class="category-section" data-cat="forms">
+    <h2 class="category-heading">Forms &amp; Inputs</h2>
+
+    <!-- Text input -->
+    <div class="element-card" id="text-input">
+      <div class="element-card-header">
+        <h3>Text Input</h3>
+        <span class="element-badge forms">Forms</span>
+      </div>
+      <div class="element-demo">
+        <div class="demo-form-group">
+          <label class="demo-label">Full Name</label>
+          <input class="demo-input" type="text" placeholder="Enter your name...">
+        </div>
+      </div>
+      <div class="element-info">
+        <p class="element-desc">A single-line text field with a label and placeholder. The most fundamental form element for collecting short text input like names, emails, or search queries.</p>
+        <button class="copy-btn" data-snippet="Add a text input field with a label above it and placeholder text inside. On focus, highlight the border with an accent color. Style it with a dark background, subtle border, rounded corners, and comfortable padding. Include proper label-input association with 'for' and 'id' attributes.">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></svg>
+          Copy Snippet
+        </button>
+      </div>
+    </div>
+
+    <!-- Textarea -->
+    <div class="element-card" id="textarea">
+      <div class="element-card-header">
+        <h3>Textarea</h3>
+        <span class="element-badge forms">Forms</span>
+      </div>
+      <div class="element-demo">
+        <div class="demo-form-group">
+          <label class="demo-label">Message</label>
+          <textarea class="demo-textarea" placeholder="Write your message..."></textarea>
+        </div>
+      </div>
+      <div class="element-info">
+        <p class="element-desc">A multi-line text field for longer input like messages, descriptions, or comments. Can be vertically resized by the user. Shows a scrollbar when content overflows.</p>
+        <button class="copy-btn" data-snippet="Add a textarea field with a label above it and placeholder text. Make it vertically resizable with a minimum height of about 100px. Style it to match other form inputs with a dark background, subtle border, and accent-colored border on focus.">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></svg>
+          Copy Snippet
+        </button>
+      </div>
+    </div>
+
+    <!-- Select -->
+    <div class="element-card" id="select">
+      <div class="element-card-header">
+        <h3>Select / Dropdown</h3>
+        <span class="element-badge forms">Forms</span>
+      </div>
+      <div class="element-demo">
+        <div class="demo-form-group">
+          <label class="demo-label">Country</label>
+          <select class="demo-select">
+            <option value="">Choose a country...</option>
+            <option>United States</option>
+            <option>Canada</option>
+            <option>United Kingdom</option>
+            <option>Australia</option>
+          </select>
+        </div>
+      </div>
+      <div class="element-info">
+        <p class="element-desc">A form control that lets users pick one option from a dropdown list. Clicking opens a native or custom menu of choices. Used when there are too many options for radio buttons.</p>
+        <button class="copy-btn" data-snippet="Add a select dropdown with a label above it and a placeholder option. Include 4-5 options to choose from. Style it with a dark background to match other form fields, with an accent border on focus. Use the native HTML select element for accessibility.">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></svg>
+          Copy Snippet
+        </button>
+      </div>
+    </div>
+
+    <!-- Checkbox -->
+    <div class="element-card" id="checkbox">
+      <div class="element-card-header">
+        <h3>Checkbox</h3>
+        <span class="element-badge forms">Forms</span>
+      </div>
+      <div class="element-demo">
+        <div class="demo-check-group">
+          <label class="demo-check-label"><input type="checkbox" checked> Receive email notifications</label>
+          <label class="demo-check-label"><input type="checkbox"> Receive SMS alerts</label>
+          <label class="demo-check-label"><input type="checkbox"> Agree to terms and conditions</label>
+        </div>
+      </div>
+      <div class="element-info">
+        <p class="element-desc">Square toggleable inputs that allow users to select multiple options independently. Each checkbox is either checked or unchecked. Used for opt-ins, filters, or multi-select scenarios.</p>
+        <button class="copy-btn" data-snippet="Add a group of checkboxes, each with a label next to it. Users can check or uncheck each option independently. Use accent color for the checked state. Make the entire label clickable (not just the small checkbox square). Space them vertically for readability.">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></svg>
+          Copy Snippet
+        </button>
+      </div>
+    </div>
+
+    <!-- Radio -->
+    <div class="element-card" id="radio">
+      <div class="element-card-header">
+        <h3>Radio Button</h3>
+        <span class="element-badge forms">Forms</span>
+      </div>
+      <div class="element-demo">
+        <div class="demo-radio-group">
+          <label class="demo-radio-label"><input type="radio" name="plan" checked> Free Plan</label>
+          <label class="demo-radio-label"><input type="radio" name="plan"> Pro Plan ($9/mo)</label>
+          <label class="demo-radio-label"><input type="radio" name="plan"> Enterprise (Custom)</label>
+        </div>
+      </div>
+      <div class="element-info">
+        <p class="element-desc">Circular toggles in a group where only one option can be selected at a time. Selecting one automatically deselects the others. Used for mutually exclusive choices.</p>
+        <button class="copy-btn" data-snippet="Add a radio button group with 3 options where only one can be selected at a time. Each radio has a circular indicator and a label. Use the same 'name' attribute for all radios in the group. Make labels clickable and use accent color for the selected state.">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></svg>
+          Copy Snippet
+        </button>
+      </div>
+    </div>
+
+    <!-- Toggle -->
+    <div class="element-card" id="toggle">
+      <div class="element-card-header">
+        <h3>Toggle / Switch</h3>
+        <span class="element-badge forms">Forms</span>
+      </div>
+      <div class="element-demo">
+        <div class="demo-toggle-wrap">
+          <button class="demo-toggle on" aria-label="Toggle switch"></button>
+          <span class="demo-toggle-label">On</span>
+        </div>
+      </div>
+      <div class="element-info">
+        <p class="element-desc">A sliding switch that toggles between on/off states. Visually distinct from a checkbox — the knob slides left/right and the track changes color. Used for settings and preferences.</p>
+        <button class="copy-btn" data-snippet="Add a toggle switch component with an on/off state. It should have a rounded track and a circular knob that slides from left to right. When on, the track turns accent-colored and the knob moves right. When off, the track is gray and the knob is left. Add a label next to it showing the current state.">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></svg>
+          Copy Snippet
+        </button>
+      </div>
+    </div>
+
+    <!-- Slider -->
+    <div class="element-card" id="slider">
+      <div class="element-card-header">
+        <h3>Slider / Range</h3>
+        <span class="element-badge forms">Forms</span>
+      </div>
+      <div class="element-demo">
+        <div class="demo-slider-wrap">
+          <input class="demo-range" type="range" min="0" max="100" value="65">
+          <span class="demo-range-value">65</span>
+        </div>
+      </div>
+      <div class="element-info">
+        <p class="element-desc">A horizontal track with a draggable thumb for selecting a value within a range. Displays the current value alongside it. Used for volume, brightness, price ranges, etc.</p>
+        <button class="copy-btn" data-snippet="Add a range slider with a minimum of 0 and maximum of 100. Display the current value next to the slider that updates in real-time as the user drags. Style the track and thumb with accent colors. Use the native HTML range input for accessibility.">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></svg>
+          Copy Snippet
+        </button>
+      </div>
+    </div>
+
+    <!-- Date picker -->
+    <div class="element-card" id="date-picker">
+      <div class="element-card-header">
+        <h3>Date Picker</h3>
+        <span class="element-badge forms">Forms</span>
+      </div>
+      <div class="element-demo">
+        <div class="demo-form-group">
+          <label class="demo-label">Select Date</label>
+          <input class="demo-date" type="date">
+        </div>
+      </div>
+      <div class="element-info">
+        <p class="element-desc">An input field that opens a calendar popup for selecting dates. The native HTML date input provides a consistent, accessible experience across browsers.</p>
+        <button class="copy-btn" data-snippet="Add a date picker input with a label. Use the native HTML date input type for browser-provided calendar popup. Style the input to match the rest of the form with a dark background, subtle border, and accent-colored focus state. Support the dark color-scheme for the native popup.">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></svg>
+          Copy Snippet
+        </button>
+      </div>
+    </div>
+
+    <!-- File upload -->
+    <div class="element-card" id="file-upload">
+      <div class="element-card-header">
+        <h3>File Upload / Drag-and-Drop Zone</h3>
+        <span class="element-badge forms">Forms</span>
+      </div>
+      <div class="element-demo">
+        <div class="demo-dropzone" id="demo-dropzone">
+          <div class="demo-dropzone-icon">📁</div>
+          <div class="demo-dropzone-text">Drag files here or click to upload</div>
+        </div>
+      </div>
+      <div class="element-info">
+        <p class="element-desc">A dashed-border zone where users can drag and drop files or click to open a file browser. Visually indicates the drop target and shows feedback when files are dragged over it.</p>
+        <button class="copy-btn" data-snippet="Add a file upload area with a dashed border, an upload icon, and text saying 'Drag files here or click to upload.' When files are dragged over it, highlight the border with an accent color and change the background. On drop or click, show the selected file name(s). Support multiple file selection.">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></svg>
+          Copy Snippet
+        </button>
+      </div>
+    </div>
+
+    <!-- Search bar -->
+    <div class="element-card" id="search-bar">
+      <div class="element-card-header">
+        <h3>Search Bar (with Autocomplete)</h3>
+        <span class="element-badge forms">Forms</span>
+      </div>
+      <div class="element-demo">
+        <div class="demo-search-wrap">
+          <span class="demo-search-icon">🔍</span>
+          <input class="demo-search-input" id="demo-search-input" type="text" placeholder="Search...">
+          <div class="demo-autocomplete" id="demo-autocomplete"></div>
+        </div>
+      </div>
+      <div class="element-info">
+        <p class="element-desc">A text input with a search icon and a dropdown of suggestions that appear as the user types. Autocomplete items are clickable to fill the search field.</p>
+        <button class="copy-btn" data-snippet="Add a search bar with a magnifying glass icon on the left, a text input, and an autocomplete dropdown that shows matching suggestions as the user types. Clicking a suggestion fills the input. The dropdown should have a subtle shadow and appear directly below the input. Close it when clicking outside.">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></svg>
+          Copy Snippet
+        </button>
+      </div>
+    </div>
+
+    <!-- Validation -->
+    <div class="element-card" id="form-validation">
+      <div class="element-card-header">
+        <h3>Form Validation States</h3>
+        <span class="element-badge forms">Forms</span>
+      </div>
+      <div class="element-demo">
+        <div class="demo-validation-group">
+          <div class="demo-form-group">
+            <label class="demo-label">Email (error)</label>
+            <input class="demo-input error" type="text" value="not-an-email">
+            <div class="demo-validation-msg error">Please enter a valid email address.</div>
+          </div>
+          <div class="demo-form-group">
+            <label class="demo-label">Username (success)</label>
+            <input class="demo-input success" type="text" value="spencer_dev">
+            <div class="demo-validation-msg success">Username is available!</div>
+          </div>
+          <div class="demo-form-group">
+            <label class="demo-label">Password (warning)</label>
+            <input class="demo-input warning" type="password" value="12345">
+            <div class="demo-validation-msg warning">Password is weak. Consider adding symbols.</div>
+          </div>
+        </div>
+      </div>
+      <div class="element-info">
+        <p class="element-desc">Visual feedback on form inputs showing error (red), success (green), and warning (yellow) states. Each includes a colored border and a help message below the field.</p>
+        <button class="copy-btn" data-snippet="Add form validation states to input fields. Show three states: error (red border with error message below), success (green border with confirmation message), and warning (yellow/orange border with advisory message). The validation message text should match the border color. Apply these states via CSS classes.">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></svg>
+          Copy Snippet
+        </button>
+      </div>
+    </div>
+
+    <!-- Button variants -->
+    <div class="element-card" id="button-variants">
+      <div class="element-card-header">
+        <h3>Button Variants</h3>
+        <span class="element-badge forms">Forms</span>
+      </div>
+      <div class="element-demo">
+        <div class="demo-buttons">
+          <button class="demo-btn primary">Primary</button>
+          <button class="demo-btn secondary">Secondary</button>
+          <button class="demo-btn outline">Outline</button>
+          <button class="demo-btn ghost">Ghost</button>
+          <button class="demo-btn icon-btn">♥</button>
+          <button class="demo-btn fab">+</button>
+        </div>
+      </div>
+      <div class="element-info">
+        <p class="element-desc">Different button styles for different levels of emphasis. Primary (solid accent), Secondary (subtle fill), Outline (border only), Ghost (text only), Icon (circular icon), and FAB (floating action button).</p>
+        <button class="copy-btn" data-snippet="Add a set of button variants: Primary (solid accent background, dark text), Secondary (subtle gray background), Outline (border only, no fill), Ghost (text only, no background or border), Icon (small circular button with just an icon), and FAB (larger circular floating action button with a shadow). All should have hover states.">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></svg>
+          Copy Snippet
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       DATA DISPLAY
+       ========================================== -->
+  <section class="category-section" data-cat="data">
+    <h2 class="category-heading">Data Display</h2>
+
+    <!-- Table -->
+    <div class="element-card" id="table">
+      <div class="element-card-header">
+        <h3>Table (Sortable)</h3>
+        <span class="element-badge data">Data</span>
+      </div>
+      <div class="element-demo">
+        <div class="demo-table-wrap">
+          <table class="demo-table">
+            <thead>
+              <tr>
+                <th data-sort>Name <span class="sort-arrow"></span></th>
+                <th data-sort>Role <span class="sort-arrow"></span></th>
+                <th data-sort>Revenue <span class="sort-arrow"></span></th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>Alice Chen</td><td>Engineer</td><td>$142,000</td></tr>
+              <tr><td>Bob Martinez</td><td>Designer</td><td>$98,500</td></tr>
+              <tr><td>Carol Wu</td><td>Manager</td><td>$215,000</td></tr>
+              <tr><td>Dave Kim</td><td>Analyst</td><td>$76,300</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+      <div class="element-info">
+        <p class="element-desc">A data table with headers that can be clicked to sort rows. Alternating row shading (striped) improves readability. Used for structured data like lists of users, transactions, or metrics.</p>
+        <button class="copy-btn" data-snippet="Add a data table with sortable column headers. Clicking a header sorts the rows by that column (toggle ascending/descending). Use alternating row backgrounds (striped) for readability. Show a small arrow indicator on the sorted column. Style with subtle borders and comfortable cell padding.">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></svg>
+          Copy Snippet
+        </button>
+      </div>
+    </div>
+
+    <!-- List -->
+    <div class="element-card" id="list">
+      <div class="element-card-header">
+        <h3>List</h3>
+        <span class="element-badge data">Data</span>
+      </div>
+      <div class="element-demo">
+        <div class="demo-lists">
+          <div class="demo-list-section">
+            <h5>Unordered</h5>
+            <ul><li>First item</li><li>Second item</li><li>Third item</li></ul>
+          </div>
+          <div class="demo-list-section">
+            <h5>Ordered</h5>
+            <ol><li>Step one</li><li>Step two</li><li>Step three</li></ol>
+          </div>
+          <div class="demo-list-section">
+            <h5>Description</h5>
+            <dl><dt>API</dt><dd>Application Programming Interface</dd><dt>SDK</dt><dd>Software Development Kit</dd></dl>
+          </div>
+        </div>
+      </div>
+      <div class="element-info">
+        <p class="element-desc">Text items arranged vertically. Unordered lists (bullets), ordered lists (numbers), and description lists (term + definition pairs). Fundamental for content structure.</p>
+        <button class="copy-btn" data-snippet="Add three types of lists: an unordered list with bullet points, an ordered list with numbers, and a description list with bold terms and their definitions. Use comfortable spacing between items and subtle text styling. Indent list items from their markers.">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></svg>
+          Copy Snippet
+        </button>
+      </div>
+    </div>
+
+    <!-- Badge / Tag / Chip -->
+    <div class="element-card" id="badge-tag-chip">
+      <div class="element-card-header">
+        <h3>Badge / Tag / Chip</h3>
+        <span class="element-badge data">Data</span>
+      </div>
+      <div class="element-demo">
+        <div class="demo-badges">
+          <span class="demo-badge teal">New</span>
+          <span class="demo-badge green">Active</span>
+          <span class="demo-badge red">Urgent</span>
+          <span class="demo-badge yellow">Pending</span>
+          <span class="demo-badge purple">Beta</span>
+          <span class="demo-chip">React <button class="demo-chip-close">×</button></span>
+          <span class="demo-chip">Vue.js <button class="demo-chip-close">×</button></span>
+          <span class="demo-chip">Svelte <button class="demo-chip-close">×</button></span>
+        </div>
+      </div>
+      <div class="element-info">
+        <p class="element-desc">Small labels for status, categories, or tags. Badges are non-interactive colored pills. Chips are interactive and can be dismissed (X button). Used for filtering, labeling, and categorization.</p>
+        <button class="copy-btn" data-snippet="Add badge and chip components. Badges are small, colored, pill-shaped labels (like 'New', 'Active', 'Urgent') with tinted backgrounds matching their meaning. Chips are similar but include a dismiss (X) button that removes them when clicked. Support multiple color variants for different statuses.">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></svg>
+          Copy Snippet
+        </button>
+      </div>
+    </div>
+
+    <!-- Avatar -->
+    <div class="element-card" id="avatar">
+      <div class="element-card-header">
+        <h3>Avatar</h3>
+        <span class="element-badge data">Data</span>
+      </div>
+      <div class="element-demo">
+        <div class="demo-avatars">
+          <div class="demo-avatar sm">A<span class="status-dot online"></span></div>
+          <div class="demo-avatar md">B<span class="status-dot away"></span></div>
+          <div class="demo-avatar lg">C<span class="status-dot offline"></span></div>
+        </div>
+      </div>
+      <div class="element-info">
+        <p class="element-desc">Circular profile images (or initials as fallback) in various sizes. Often include a status indicator dot (online/away/offline) at the corner. Used in user lists, comments, and chat.</p>
+        <button class="copy-btn" data-snippet="Add avatar components in three sizes (small 32px, medium 44px, large 56px). Use a circular shape with user initials as a fallback when no image is provided. Add a small colored status dot at the bottom-right corner: green for online, yellow for away, gray for offline. Use a gradient background for the initial avatars.">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></svg>
+          Copy Snippet
+        </button>
+      </div>
+    </div>
+
+    <!-- Stat card -->
+    <div class="element-card" id="stat-card">
+      <div class="element-card-header">
+        <h3>Stat Card / KPI</h3>
+        <span class="element-badge data">Data</span>
+      </div>
+      <div class="element-demo">
+        <div class="demo-stats">
+          <div class="demo-stat">
+            <div class="demo-stat-label">Revenue</div>
+            <div class="demo-stat-value">$48.2K</div>
+            <div class="demo-stat-trend up">↑ 12.5%</div>
+          </div>
+          <div class="demo-stat">
+            <div class="demo-stat-label">Users</div>
+            <div class="demo-stat-value">2,847</div>
+            <div class="demo-stat-trend up">↑ 8.3%</div>
+          </div>
+          <div class="demo-stat">
+            <div class="demo-stat-label">Churn</div>
+            <div class="demo-stat-value">3.2%</div>
+            <div class="demo-stat-trend down">↓ 0.4%</div>
+          </div>
+        </div>
+      </div>
+      <div class="element-info">
+        <p class="element-desc">Compact cards displaying a key metric with its label and a trend indicator (up/down arrow with percentage). Used on dashboards to show KPIs at a glance.</p>
+        <button class="copy-btn" data-snippet="Add stat/KPI cards in a responsive grid. Each card shows a small label at top, a large bold number in the middle, and a trend indicator below (up arrow green for positive, down arrow red for negative, with a percentage). Use a subtle card background with a border. Display 3-4 stats in a row on desktop, stacking on mobile.">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></svg>
+          Copy Snippet
+        </button>
+      </div>
+    </div>
+
+    <!-- Timeline -->
+    <div class="element-card" id="timeline">
+      <div class="element-card-header">
+        <h3>Timeline</h3>
+        <span class="element-badge data">Data</span>
+      </div>
+      <div class="element-demo">
+        <div class="demo-timeline">
+          <div class="demo-timeline-item">
+            <div class="demo-timeline-date">Mar 16, 2026</div>
+            <div class="demo-timeline-title">Project launched</div>
+            <div class="demo-timeline-desc">Initial release deployed to production.</div>
+          </div>
+          <div class="demo-timeline-item">
+            <div class="demo-timeline-date">Mar 10, 2026</div>
+            <div class="demo-timeline-title">Beta testing complete</div>
+            <div class="demo-timeline-desc">All critical bugs resolved and signed off.</div>
+          </div>
+          <div class="demo-timeline-item">
+            <div class="demo-timeline-date">Feb 28, 2026</div>
+            <div class="demo-timeline-title">Development started</div>
+            <div class="demo-timeline-desc">Team kicked off the first sprint.</div>
+          </div>
+        </div>
+      </div>
+      <div class="element-info">
+        <p class="element-desc">A vertical sequence of events with dates, titles, and descriptions connected by a line with dot markers. Used for activity logs, changelogs, or project milestones.</p>
+        <button class="copy-btn" data-snippet="Add a vertical timeline with a continuous line on the left and circular dot markers for each event. Each event has a date, title, and description. The most recent event is at the top. Use an accent color for the dot markers and a subtle color for the connecting line. Space events evenly.">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></svg>
+          Copy Snippet
+        </button>
+      </div>
+    </div>
+
+    <!-- Accordion -->
+    <div class="element-card" id="accordion">
+      <div class="element-card-header">
+        <h3>Accordion / Collapsible</h3>
+        <span class="element-badge data">Data</span>
+      </div>
+      <div class="element-demo">
+        <div class="demo-accordion">
+          <div class="demo-accordion-item">
+            <button class="demo-accordion-header">What is an accordion? <span class="demo-accordion-arrow">▼</span></button>
+            <div class="demo-accordion-body"><div class="demo-accordion-body-inner">An accordion is a vertically stacked list of headers that can be clicked to reveal or hide content sections. Only one section is typically open at a time.</div></div>
+          </div>
+          <div class="demo-accordion-item">
+            <button class="demo-accordion-header">When should I use one? <span class="demo-accordion-arrow">▼</span></button>
+            <div class="demo-accordion-body"><div class="demo-accordion-body-inner">Use accordions for FAQs, settings panels, or any content that benefits from progressive disclosure — showing information only when requested.</div></div>
+          </div>
+          <div class="demo-accordion-item">
+            <button class="demo-accordion-header">Is it accessible? <span class="demo-accordion-arrow">▼</span></button>
+            <div class="demo-accordion-body"><div class="demo-accordion-body-inner">Yes, when built with proper ARIA attributes and keyboard navigation. Each header should be a button element, and expanded/collapsed state should be communicated to screen readers.</div></div>
+          </div>
+        </div>
+      </div>
+      <div class="element-info">
+        <p class="element-desc">Vertically stacked sections that expand and collapse when clicked. Only one section is typically open at a time. A chevron or arrow indicator shows the open/closed state.</p>
+        <button class="copy-btn" data-snippet="Add an accordion component with 3 collapsible sections. Each section has a header with text and a chevron arrow that rotates when opened. Clicking a header expands that section and collapses the others (single-open behavior). Animate the content height smoothly. Use button elements for headers for accessibility.">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></svg>
+          Copy Snippet
+        </button>
+      </div>
+    </div>
+
+    <!-- Carousel -->
+    <div class="element-card" id="carousel">
+      <div class="element-card-header">
+        <h3>Carousel / Slider</h3>
+        <span class="element-badge data">Data</span>
+      </div>
+      <div class="element-demo">
+        <div class="demo-carousel">
+          <div class="demo-carousel-track">
+            <div class="demo-carousel-slide">🏔️ Slide 1</div>
+            <div class="demo-carousel-slide">🌊 Slide 2</div>
+            <div class="demo-carousel-slide">🌅 Slide 3</div>
+          </div>
+          <button class="demo-carousel-btn prev">‹</button>
+          <button class="demo-carousel-btn next">›</button>
+          <div class="demo-carousel-dots">
+            <button class="demo-carousel-dot active"></button>
+            <button class="demo-carousel-dot"></button>
+            <button class="demo-carousel-dot"></button>
+          </div>
+        </div>
+      </div>
+      <div class="element-info">
+        <p class="element-desc">A horizontally scrolling container that shows one slide at a time with previous/next arrows and dot indicators. Used for image galleries, testimonials, or featured content.</p>
+        <button class="copy-btn" data-snippet="Add an image carousel with prev/next arrow buttons on the sides and dot indicators at the bottom. Show one slide at a time, cycling through them. Animate the slide transition smoothly. The active dot should be highlighted. Clicking dots navigates directly to that slide. Wrap around from last to first slide.">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></svg>
+          Copy Snippet
+        </button>
+      </div>
+    </div>
+
+    <!-- Image gallery / Lightbox -->
+    <div class="element-card" id="image-gallery">
+      <div class="element-card-header">
+        <h3>Image Gallery / Lightbox</h3>
+        <span class="element-badge data">Data</span>
+      </div>
+      <div class="element-demo">
+        <div class="demo-gallery">
+          <div class="demo-gallery-thumb">🌄</div>
+          <div class="demo-gallery-thumb">🏖️</div>
+          <div class="demo-gallery-thumb">🌌</div>
+          <div class="demo-gallery-thumb">🌿</div>
+        </div>
+      </div>
+      <div class="element-info">
+        <p class="element-desc">A grid of thumbnail images that open in a full-screen lightbox overlay when clicked. The lightbox shows the image larger with a dark backdrop. Click the backdrop to close.</p>
+        <button class="copy-btn" data-snippet="Add an image gallery with thumbnails in a grid layout. When a thumbnail is clicked, open a lightbox overlay showing the image enlarged with a dark backdrop. Clicking the backdrop closes the lightbox. Add a scale-in animation when the lightbox opens. Use CSS Grid for the thumbnail layout with equal-sized square cells.">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></svg>
+          Copy Snippet
+        </button>
+      </div>
+    </div>
+
+    <!-- Code block -->
+    <div class="element-card" id="code-block">
+      <div class="element-card-header">
+        <h3>Code Block</h3>
+        <span class="element-badge data">Data</span>
+      </div>
+      <div class="element-demo">
+        <div class="demo-codeblock">
+          <div class="demo-codeblock-header">
+            <span class="demo-codeblock-lang">JavaScript</span>
+            <button class="demo-codeblock-copy">Copy</button>
+          </div>
+          <pre><span class="kw">function</span> <span class="fn">greet</span>(name) {
+  <span class="cm">// Say hello</span>
+  <span class="kw">const</span> msg <span class="op">=</span> <span class="str">`Hello, ${name}!`</span>;
+  console.<span class="fn">log</span>(msg);
+  <span class="kw">return</span> msg;
+}</pre>
+        </div>
+      </div>
+      <div class="element-info">
+        <p class="element-desc">A styled block for displaying source code with syntax-style coloring, a language label, and a copy button. Uses a monospace font and a slightly different background.</p>
+        <button class="copy-btn" data-snippet="Add a code block component with a header showing the language name and a copy button. The code content uses a monospace font with syntax-style coloring (keywords in purple, strings in green, functions in blue, comments in gray). The copy button copies the code to clipboard and shows brief 'Copied!' feedback.">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></svg>
+          Copy Snippet
+        </button>
+      </div>
+    </div>
+
+    <!-- Blockquote / Callout -->
+    <div class="element-card" id="blockquote-callout">
+      <div class="element-card-header">
+        <h3>Blockquote / Callout</h3>
+        <span class="element-badge data">Data</span>
+      </div>
+      <div class="element-demo">
+        <div class="demo-callouts">
+          <div class="demo-callout info"><span class="demo-callout-icon">ℹ️</span> This is an informational callout for neutral, helpful context.</div>
+          <div class="demo-callout warn"><span class="demo-callout-icon">⚠️</span> This is a warning callout highlighting something to be careful about.</div>
+          <div class="demo-callout tip"><span class="demo-callout-icon">💡</span> This is a tip callout with a helpful suggestion or best practice.</div>
+        </div>
+      </div>
+      <div class="element-info">
+        <p class="element-desc">Styled content blocks with a left border accent and icon to draw attention. Variants include info (blue), warning (yellow), and tip (green). Used in documentation and articles.</p>
+        <button class="copy-btn" data-snippet="Add callout/blockquote components with three variants: Info (blue left border and tinted background), Warning (yellow/orange), and Tip (green). Each has an icon on the left and text content. Use a colored left border (3-4px), tinted background matching the variant color, and an emoji or SVG icon. Keep the text readable against the tinted background.">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></svg>
+          Copy Snippet
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       FEEDBACK & STATUS
+       ========================================== -->
+  <section class="category-section" data-cat="feedback">
+    <h2 class="category-heading">Feedback &amp; Status</h2>
+
+    <!-- Toast -->
+    <div class="element-card" id="toast">
+      <div class="element-card-header">
+        <h3>Toast / Snackbar Notification</h3>
+        <span class="element-badge feedback">Feedback</span>
+      </div>
+      <div class="element-demo">
+        <div class="demo-toast-triggers">
+          <button class="demo-toast-btn success" onclick="showToast('success','Changes saved successfully!')">Success Toast</button>
+          <button class="demo-toast-btn error" onclick="showToast('error','Something went wrong. Please try again.')">Error Toast</button>
+          <button class="demo-toast-btn warning" onclick="showToast('warning','Your session expires in 5 minutes.')">Warning Toast</button>
+        </div>
+      </div>
+      <div class="element-info">
+        <p class="element-desc">Temporary notification messages that slide in from the corner, display for a few seconds, then auto-dismiss. Variants: success (green), error (red), warning (yellow).</p>
+        <button class="copy-btn" data-snippet="Add a toast notification system. Toasts should slide in from the top-right corner, auto-dismiss after 3 seconds, and support success (green), error (red), and warning (yellow) variants with an icon and dismiss button. Stack multiple toasts vertically. Animate in with a slide and fade, animate out the same way.">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></svg>
+          Copy Snippet
+        </button>
+      </div>
+    </div>
+
+    <!-- Alert / Banner -->
+    <div class="element-card" id="alert-banner">
+      <div class="element-card-header">
+        <h3>Alert / Banner</h3>
+        <span class="element-badge feedback">Feedback</span>
+      </div>
+      <div class="element-demo">
+        <div class="demo-alerts">
+          <div class="demo-alert info">ℹ️ A new version is available. Refresh to update. <button class="demo-alert-dismiss">×</button></div>
+          <div class="demo-alert success">✓ Your profile has been updated. <button class="demo-alert-dismiss">×</button></div>
+          <div class="demo-alert warning">⚠ Storage is 90% full. Consider upgrading. <button class="demo-alert-dismiss">×</button></div>
+          <div class="demo-alert error">✕ Payment failed. Check your card details. <button class="demo-alert-dismiss">×</button></div>
+        </div>
+      </div>
+      <div class="element-info">
+        <p class="element-desc">Full-width alert bars for persistent messages that stay visible until dismissed. Four variants for different severity levels: info, success, warning, and error.</p>
+        <button class="copy-btn" data-snippet="Add alert/banner components with four variants: info (blue), success (green), warning (yellow), and error (red). Each has a colored background tint, matching border, an icon on the left, message text, and a dismiss (X) button on the right. Clicking dismiss hides the alert. Display them as full-width bars stacked vertically.">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></svg>
+          Copy Snippet
+        </button>
+      </div>
+    </div>
+
+    <!-- Progress bar -->
+    <div class="element-card" id="progress-bar">
+      <div class="element-card-header">
+        <h3>Progress Bar</h3>
+        <span class="element-badge feedback">Feedback</span>
+      </div>
+      <div class="element-demo">
+        <div class="demo-progress-wrap">
+          <div class="demo-progress-label">Upload progress: 75%</div>
+          <div class="demo-progress-track">
+            <div class="demo-progress-fill" id="progress-fill"></div>
+          </div>
+        </div>
+      </div>
+      <div class="element-info">
+        <p class="element-desc">A horizontal bar that fills from left to right to show completion percentage. The filled portion uses an accent color against a gray track. Shows a label with the percentage.</p>
+        <button class="copy-btn" data-snippet="Add a progress bar with a gray track and a colored fill that represents the completion percentage. Include a label above showing the percentage. Animate the fill width smoothly when the value changes. The fill should use the accent color. Make the bar rounded with a small height (about 8px).">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></svg>
+          Copy Snippet
+        </button>
+      </div>
+    </div>
+
+    <!-- Spinner -->
+    <div class="element-card" id="spinner">
+      <div class="element-card-header">
+        <h3>Loading Spinner</h3>
+        <span class="element-badge feedback">Feedback</span>
+      </div>
+      <div class="element-demo">
+        <div class="demo-spinners">
+          <div class="demo-spinner"></div>
+          <div class="demo-spinner lg"></div>
+          <div class="demo-dots-spinner">
+            <span></span><span></span><span></span>
+          </div>
+        </div>
+      </div>
+      <div class="element-info">
+        <p class="element-desc">Animated indicators that show something is loading. A spinning ring is the most common pattern. Dots that pulse or bounce are an alternative. Pure CSS, no images needed.</p>
+        <button class="copy-btn" data-snippet="Add a loading spinner using pure CSS animation. Create a circle with a transparent border on three sides and an accent-colored border on the top, then rotate it infinitely. Provide two sizes (small 32px and large 48px). Also add an alternative three-dot loading animation where dots pulse in sequence.">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></svg>
+          Copy Snippet
+        </button>
+      </div>
+    </div>
+
+    <!-- Skeleton -->
+    <div class="element-card" id="skeleton">
+      <div class="element-card-header">
+        <h3>Skeleton Screen</h3>
+        <span class="element-badge feedback">Feedback</span>
+      </div>
+      <div class="element-demo">
+        <div class="demo-skeleton">
+          <div class="skel-row">
+            <div class="skel-circle"></div>
+            <div style="flex:1; display:flex; flex-direction:column; gap:8px;">
+              <div class="skel-line short"></div>
+              <div class="skel-line medium"></div>
+            </div>
+          </div>
+          <div class="skel-line"></div>
+          <div class="skel-line medium"></div>
+          <div class="skel-line short"></div>
+        </div>
+      </div>
+      <div class="element-info">
+        <p class="element-desc">Animated gray placeholder shapes that mimic the layout of loading content. A shimmer animation moves across them from left to right. Shows users something is coming.</p>
+        <button class="copy-btn" data-snippet="Add skeleton loading placeholders that show animated gray bars and shapes matching the layout of the content being loaded. Use a shimmer animation (a gradient that moves from left to right across the shapes). Include a circular skeleton for avatars and rectangular bars of varying widths for text lines. Animate with CSS only.">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></svg>
+          Copy Snippet
+        </button>
+      </div>
+    </div>
+
+    <!-- Tooltip -->
+    <div class="element-card" id="tooltip">
+      <div class="element-card-header">
+        <h3>Tooltip</h3>
+        <span class="element-badge feedback">Feedback</span>
+      </div>
+      <div class="element-demo">
+        <div class="demo-tooltip-area">
+          <div class="demo-tooltip-trigger">
+            Hover me
+            <div class="demo-tooltip-bubble">This is a tooltip!</div>
+          </div>
+          <div class="demo-tooltip-trigger">
+            Or me
+            <div class="demo-tooltip-bubble">Another helpful hint</div>
+          </div>
+        </div>
+      </div>
+      <div class="element-info">
+        <p class="element-desc">Small text bubbles that appear on hover over a trigger element. Positioned above (or below) the trigger with a small arrow pointing to it. Used for brief explanations or labels.</p>
+        <button class="copy-btn" data-snippet="Add tooltips that appear when hovering over trigger elements. The tooltip should be a small dark bubble positioned above the element with a small triangular arrow pointing down. Fade in smoothly on hover, fade out on mouse leave. Use CSS-only implementation with ::before/::after pseudo-elements or a child element and :hover to toggle visibility.">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></svg>
+          Copy Snippet
+        </button>
+      </div>
+    </div>
+
+    <!-- Popover -->
+    <div class="element-card" id="popover">
+      <div class="element-card-header">
+        <h3>Popover</h3>
+        <span class="element-badge feedback">Feedback</span>
+      </div>
+      <div class="element-demo">
+        <div class="demo-popover-wrap">
+          <button class="demo-popover-trigger" id="popover-trigger">Click for popover</button>
+          <div class="demo-popover-content" id="popover-content">
+            <h5>Popover Title</h5>
+            <p>Popovers contain richer content than tooltips — text, buttons, forms, or any HTML. They open on click rather than hover.</p>
+          </div>
+        </div>
+      </div>
+      <div class="element-info">
+        <p class="element-desc">A floating panel triggered by clicking an element. Richer than a tooltip — can contain titles, text, buttons, or forms. Closes when clicking outside.</p>
+        <button class="copy-btn" data-snippet="Add a popover component that opens when clicking a trigger button. The popover is a floating panel positioned above the trigger with a title, text content, and optionally action buttons. Close it by clicking outside. Add a subtle shadow and border. Animate it appearing with a scale-in effect.">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></svg>
+          Copy Snippet
+        </button>
+      </div>
+    </div>
+
+    <!-- Empty state -->
+    <div class="element-card" id="empty-state">
+      <div class="element-card-header">
+        <h3>Empty State</h3>
+        <span class="element-badge feedback">Feedback</span>
+      </div>
+      <div class="element-demo">
+        <div class="demo-empty-state">
+          <div class="demo-empty-icon">📭</div>
+          <h4>No messages yet</h4>
+          <p>When you receive messages, they'll appear here.</p>
+          <button>Compose Message</button>
+        </div>
+      </div>
+      <div class="element-info">
+        <p class="element-desc">A placeholder shown when a section has no content — like an empty inbox or search with no results. Includes an illustration/icon, explanatory text, and often a call-to-action.</p>
+        <button class="copy-btn" data-snippet="Add an empty state component shown when there's no content to display. Center it vertically and horizontally. Include a large illustration or emoji icon at the top, a heading explaining what's empty (like 'No messages yet'), a brief description, and an action button to help the user get started. Use muted colors for a gentle, non-alarming appearance.">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></svg>
+          Copy Snippet
+        </button>
+      </div>
+    </div>
+
+    <!-- 404 -->
+    <div class="element-card" id="error-404">
+      <div class="element-card-header">
+        <h3>Error Page (404)</h3>
+        <span class="element-badge feedback">Feedback</span>
+      </div>
+      <div class="element-demo">
+        <div class="demo-404">
+          <div class="demo-404-code">404</div>
+          <h4>Page not found</h4>
+          <p>The page you're looking for doesn't exist or has been moved.</p>
+          <a href="#">← Go back home</a>
+        </div>
+      </div>
+      <div class="element-info">
+        <p class="element-desc">A full-page error message displayed when a URL doesn't match any route. Features a large error code, friendly message, and a link back to the home page.</p>
+        <button class="copy-btn" data-snippet="Add a 404 error page with a large, prominent '404' number styled with a gradient or bold color, a 'Page not found' heading below it, a brief friendly message explaining the error, and a link or button to navigate back to the home page. Center everything on the page with generous vertical spacing.">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></svg>
+          Copy Snippet
+        </button>
+      </div>
+    </div>
+
+    <!-- Confirmation dialog -->
+    <div class="element-card" id="confirmation-dialog">
+      <div class="element-card-header">
+        <h3>Confirmation Dialog</h3>
+        <span class="element-badge feedback">Feedback</span>
+      </div>
+      <div class="element-demo">
+        <button class="trigger-btn" id="confirm-open">Delete Item</button>
+      </div>
+      <div class="element-info">
+        <p class="element-desc">A modal that asks the user to confirm a destructive or important action before it happens. Has a clear question, explanation, and Cancel/Confirm buttons.</p>
+        <button class="copy-btn" data-snippet="Add a confirmation dialog that opens as a modal when triggered. Show a warning icon, a question heading like 'Are you sure?', explanatory text about the consequences, and two buttons: Cancel (secondary) and Confirm/Delete (red/danger). Clicking Cancel closes the dialog. Clicking Confirm performs the action and closes. Add a dark backdrop behind it.">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></svg>
+          Copy Snippet
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       DYNAMIC / INTERACTIVE
+       ========================================== -->
+  <section class="category-section" data-cat="dynamic">
+    <h2 class="category-heading">Dynamic / Interactive</h2>
+
+    <!-- Hover states -->
+    <div class="element-card" id="hover-states">
+      <div class="element-card-header">
+        <h3>Hover States</h3>
+        <span class="element-badge dynamic">Dynamic</span>
+      </div>
+      <div class="element-demo">
+        <div class="demo-hover-boxes">
+          <div class="demo-hover-box color-change">Color<br>Change</div>
+          <div class="demo-hover-box elevation">Elevation<br>Lift</div>
+          <div class="demo-hover-box underline-effect"><span>Underline</span></div>
+        </div>
+      </div>
+      <div class="element-info">
+        <p class="element-desc">Visual changes when the cursor hovers over an element. Common effects: background color change, elevation (shadow + translate), and text underline reveal. Provides interaction affordance.</p>
+        <button class="copy-btn" data-snippet="Add hover state effects to interactive elements. Implement three types: (1) Color change — background and text color transition on hover, (2) Elevation — the element lifts up with translateY(-4px) and gains a box-shadow, (3) Underline — a border-bottom or pseudo-element underline animates in from the left. Use CSS transitions for smooth 200-300ms animations.">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></svg>
+          Copy Snippet
+        </button>
+      </div>
+    </div>
+
+    <!-- Click effects -->
+    <div class="element-card" id="click-effects">
+      <div class="element-card-header">
+        <h3>Click / Press Effects</h3>
+        <span class="element-badge dynamic">Dynamic</span>
+      </div>
+      <div class="element-demo">
+        <div class="demo-click-btns">
+          <button class="demo-ripple-btn">Ripple Effect</button>
+          <button class="demo-scale-btn">Scale on Press</button>
+        </div>
+      </div>
+      <div class="element-info">
+        <p class="element-desc">Visual feedback when clicking buttons. Ripple: a circular wave expands from the click point. Scale: the button shrinks slightly on press. Confirms the click registered.</p>
+        <button class="copy-btn" data-snippet="Add click effect animations to buttons. Implement two types: (1) Ripple effect — when clicked, a circular wave expands from the click point outward and fades. Create this with a span element positioned at the click coordinates, animated with scale and opacity. (2) Scale — the button scales down to 0.95 on :active and springs back on release using CSS transition.">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></svg>
+          Copy Snippet
+        </button>
+      </div>
+    </div>
+
+    <!-- Transitions -->
+    <div class="element-card" id="transitions">
+      <div class="element-card-header">
+        <h3>Transitions</h3>
+        <span class="element-badge dynamic">Dynamic</span>
+      </div>
+      <div class="element-demo">
+        <div class="demo-transitions">
+          <div class="demo-transition-row">
+            <button class="demo-transition-trigger">Fade</button>
+            <div class="demo-transition-box fade"></div>
+          </div>
+          <div class="demo-transition-row">
+            <button class="demo-transition-trigger">Slide</button>
+            <div class="demo-transition-box slide"></div>
+          </div>
+          <div class="demo-transition-row">
+            <button class="demo-transition-trigger">Scale</button>
+            <div class="demo-transition-box scale"></div>
+          </div>
+        </div>
+      </div>
+      <div class="element-info">
+        <p class="element-desc">CSS transitions that animate elements in/out. Fade (opacity), Slide (translateX), and Scale (transform scale). Click each button to toggle the transition.</p>
+        <button class="copy-btn" data-snippet="Add three CSS transition effects: (1) Fade — element transitions between opacity: 0 and opacity: 1, (2) Slide — element transitions with translateX to slide in from the left, (3) Scale — element transitions from scale(0) to scale(1). Each should use a smooth 300-500ms transition with an ease-out curve. Toggle them with a button click.">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></svg>
+          Copy Snippet
+        </button>
+      </div>
+    </div>
+
+    <!-- Scroll animations -->
+    <div class="element-card" id="scroll-animations">
+      <div class="element-card-header">
+        <h3>Scroll Animations</h3>
+        <span class="element-badge dynamic">Dynamic</span>
+      </div>
+      <div class="element-demo">
+        <div class="demo-scroll-box" id="scroll-anim-box">
+          <div class="demo-scroll-item">✨ Item 1 — scroll down to reveal more</div>
+          <div class="demo-scroll-item">🚀 Item 2 — fades in when visible</div>
+          <div class="demo-scroll-item">🎯 Item 3 — uses Intersection Observer</div>
+          <div class="demo-scroll-item">💎 Item 4 — each item animates independently</div>
+          <div class="demo-scroll-item">🎨 Item 5 — translateY + opacity transition</div>
+          <div class="demo-scroll-item">⚡ Item 6 — last item in the list</div>
+        </div>
+      </div>
+      <div class="element-info">
+        <p class="element-desc">Elements that animate (fade in, slide up) when they enter the viewport during scrolling. Uses Intersection Observer to trigger CSS transitions as the user scrolls down.</p>
+        <button class="copy-btn" data-snippet="Add scroll-triggered animations using Intersection Observer. Elements start invisible (opacity: 0, translateY: 20px) and animate to their normal position when scrolled into view. Set up an observer with threshold: 0.3 to trigger when 30% visible. Add the 'visible' CSS class when intersecting, which transitions opacity to 1 and translateY to 0 over 500ms.">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></svg>
+          Copy Snippet
+        </button>
+      </div>
+    </div>
+
+    <!-- Drag and drop -->
+    <div class="element-card" id="drag-drop">
+      <div class="element-card-header">
+        <h3>Drag and Drop</h3>
+        <span class="element-badge dynamic">Dynamic</span>
+      </div>
+      <div class="element-demo">
+        <div class="demo-dnd-list" id="dnd-list">
+          <div class="demo-dnd-item"><span class="demo-dnd-grip">⠿</span> Item Alpha</div>
+          <div class="demo-dnd-item"><span class="demo-dnd-grip">⠿</span> Item Bravo</div>
+          <div class="demo-dnd-item"><span class="demo-dnd-grip">⠿</span> Item Charlie</div>
+          <div class="demo-dnd-item"><span class="demo-dnd-grip">⠿</span> Item Delta</div>
+          <div class="demo-dnd-item"><span class="demo-dnd-grip">⠿</span> Item Echo</div>
+        </div>
+      </div>
+      <div class="element-info">
+        <p class="element-desc">A list of items that can be reordered by dragging. Each item has a grip handle. Dragging shows the item as semi-transparent, and the drop target highlights. Uses the native HTML Drag and Drop API.</p>
+        <button class="copy-btn" data-snippet="Add a drag-and-drop reorderable list. Each item has a grip/handle icon on the left. Use the HTML5 Drag and Drop API: set draggable='true', handle dragstart/dragover/drop events. While dragging, make the dragged item semi-transparent. Highlight the drop target with an accent border. On drop, move the item to its new position in the DOM.">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></svg>
+          Copy Snippet
+        </button>
+      </div>
+    </div>
+
+    <!-- Infinite scroll -->
+    <div class="element-card" id="infinite-scroll">
+      <div class="element-card-header">
+        <h3>Infinite Scroll</h3>
+        <span class="element-badge dynamic">Dynamic</span>
+      </div>
+      <div class="element-demo">
+        <div class="demo-infinite-wrap" id="infinite-scroll-wrap">
+          <div class="demo-infinite-item">Item 1</div>
+          <div class="demo-infinite-item">Item 2</div>
+          <div class="demo-infinite-item">Item 3</div>
+          <div class="demo-infinite-item">Item 4</div>
+          <div class="demo-infinite-item">Item 5</div>
+          <div class="demo-infinite-item">Item 6</div>
+          <div class="demo-infinite-item">Item 7</div>
+          <div class="demo-infinite-item">Item 8</div>
+          <div class="demo-infinite-item">Item 9</div>
+          <div class="demo-infinite-item">Item 10</div>
+          <div class="demo-infinite-loading">Loading more...</div>
+        </div>
+      </div>
+      <div class="element-info">
+        <p class="element-desc">A scrollable list that automatically loads more items when the user reaches the bottom. Shows a loading indicator while fetching. Replaces traditional pagination for feeds.</p>
+        <button class="copy-btn" data-snippet="Add infinite scroll to a list container. When the user scrolls near the bottom (within 20px), show a 'Loading more...' indicator and append new items after a brief delay. Detect scroll position by comparing scrollTop + clientHeight to scrollHeight. Stop loading after reaching a maximum number of items.">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></svg>
+          Copy Snippet
+        </button>
+      </div>
+    </div>
+
+    <!-- Typing indicator -->
+    <div class="element-card" id="typing-indicator">
+      <div class="element-card-header">
+        <h3>Typing Indicator</h3>
+        <span class="element-badge dynamic">Dynamic</span>
+      </div>
+      <div class="element-demo">
+        <div class="demo-typing-wrap">
+          <div class="demo-avatar sm" style="font-size:10px;">AI</div>
+          <div class="demo-typing-bubble">
+            <span class="demo-typing-dot"></span>
+            <span class="demo-typing-dot"></span>
+            <span class="demo-typing-dot"></span>
+          </div>
+        </div>
+      </div>
+      <div class="element-info">
+        <p class="element-desc">Three animated dots in a chat bubble indicating that someone (or an AI) is typing a response. The dots bounce in sequence. Standard in chat/messaging interfaces.</p>
+        <button class="copy-btn" data-snippet="Add a typing indicator with three dots inside a chat-bubble shape. The dots should bounce up and down in sequence with a staggered animation delay (0s, 0.2s, 0.4s). Use CSS keyframes for the bounce animation. Place it next to a small avatar to simulate a chat interface. The bubble should have a rounded shape with a pointed tail on the left.">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></svg>
+          Copy Snippet
+        </button>
+      </div>
+    </div>
+
+    <!-- Counter animation -->
+    <div class="element-card" id="counter-animation">
+      <div class="element-card-header">
+        <h3>Counter Animation</h3>
+        <span class="element-badge dynamic">Dynamic</span>
+      </div>
+      <div class="element-demo">
+        <div class="demo-counters">
+          <div class="demo-counter">
+            <div class="demo-counter-value" data-target="12847" data-suffix="">0</div>
+            <div class="demo-counter-label">Users</div>
+          </div>
+          <div class="demo-counter">
+            <div class="demo-counter-value" data-target="98" data-suffix="%">0</div>
+            <div class="demo-counter-label">Uptime</div>
+          </div>
+          <div class="demo-counter">
+            <div class="demo-counter-value" data-target="4200" data-suffix="+">0</div>
+            <div class="demo-counter-label">Downloads</div>
+          </div>
+        </div>
+      </div>
+      <div class="element-info">
+        <p class="element-desc">Numbers that count up from zero to a target value when they scroll into view. Creates a dynamic, engaging feeling for statistics. Uses Intersection Observer to trigger.</p>
+        <button class="copy-btn" data-snippet="Add counter animations that count numbers up from 0 to a target value when they scroll into view. Use Intersection Observer to detect when the counter enters the viewport, then use setInterval to increment the number at a smooth rate (about 25ms per step). Format large numbers with commas. Support suffix characters like '%' or '+'. Only animate once per page load.">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></svg>
+          Copy Snippet
+        </button>
+      </div>
+    </div>
+
+    <!-- Parallax -->
+    <div class="element-card" id="parallax">
+      <div class="element-card-header">
+        <h3>Parallax Scrolling</h3>
+        <span class="element-badge dynamic">Dynamic</span>
+      </div>
+      <div class="element-demo">
+        <div class="demo-parallax-wrap">
+          <div class="demo-parallax-bg"></div>
+          <div class="demo-parallax-fg">
+            <h3>Parallax Effect</h3>
+            <p>Background and foreground move at different speeds for depth.</p>
+          </div>
+        </div>
+      </div>
+      <div class="element-info">
+        <p class="element-desc">Background and foreground layers that scroll at different speeds, creating an illusion of depth. The background moves slower than the content. Popular for landing pages and hero sections.</p>
+        <button class="copy-btn" data-snippet="Add a parallax scrolling section where the background moves at a slower rate than the foreground content as the user scrolls. Use CSS background-attachment: fixed, or calculate scroll position in JavaScript and apply a reduced transform to the background layer. Include a gradient or image as the background with text content in the foreground.">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></svg>
+          Copy Snippet
+        </button>
+      </div>
+    </div>
+
+    <!-- Dark/light toggle -->
+    <div class="element-card" id="dark-light-toggle">
+      <div class="element-card-header">
+        <h3>Dark / Light Mode Toggle</h3>
+        <span class="element-badge dynamic">Dynamic</span>
+      </div>
+      <div class="element-demo">
+        <div class="demo-theme-wrap">
+          <div class="demo-toggle-wrap">
+            <button class="demo-toggle" id="theme-demo-toggle" aria-label="Toggle theme"></button>
+            <span class="demo-toggle-label">Toggle theme</span>
+          </div>
+          <div class="demo-theme-area dark" id="theme-demo-area">
+            <strong>Dark Mode</strong>
+            <p>This area switches between dark and light themes.</p>
+          </div>
+        </div>
+      </div>
+      <div class="element-info">
+        <p class="element-desc">A toggle switch that changes the color scheme between dark and light modes. Swaps background colors, text colors, and border colors. Common in modern web apps.</p>
+        <button class="copy-btn" data-snippet="Add a dark/light mode toggle using a switch component. When toggled, swap CSS custom properties for background, text, and border colors across the entire page. Store the preference in localStorage so it persists across sessions. Default to dark mode. Transition all color changes smoothly with a 300ms CSS transition on the body element.">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></svg>
+          Copy Snippet
+        </button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- Modal overlay (shared) -->
+<div class="modal-overlay" id="modal-overlay">
+  <div class="modal-box">
+    <div class="modal-header">
+      <h4>Confirm Action</h4>
+      <button class="modal-close" id="modal-close">×</button>
+    </div>
+    <div class="modal-body">This is a modal dialog. It appears centered with a dark backdrop. You can put any content here — forms, text, images, or other components.</div>
+    <div class="modal-footer">
+      <button class="btn-cancel" id="modal-cancel">Cancel</button>
+      <button class="btn-confirm" id="modal-confirm">Confirm</button>
+    </div>
+  </div>
+</div>
+
+<!-- Drawer -->
+<div class="drawer-overlay" id="drawer-overlay"></div>
+<div class="drawer-panel" id="drawer-panel">
+  <h4>Settings <button class="modal-close" id="drawer-close" style="float:right">×</button></h4>
+  <p style="margin-top:16px;">This is a slide-in drawer panel. It opens from the right side of the screen and can contain settings, filters, details, or any secondary content.</p>
+  <p style="margin-top:12px;">Click the overlay or the close button to dismiss.</p>
+</div>
+
+<!-- Lightbox -->
+<div class="lightbox-overlay" id="lightbox-overlay">
+  <div class="lightbox-content" id="lightbox-content"></div>
+</div>
+
+<!-- Confirmation dialog -->
+<div class="confirm-overlay" id="confirm-overlay">
+  <div class="modal-box">
+    <div class="modal-header">
+      <h4>⚠️ Are you sure?</h4>
+      <button class="modal-close" onclick="document.getElementById('confirm-overlay').classList.remove('open')">×</button>
+    </div>
+    <div class="modal-body">This action cannot be undone. This will permanently delete the item and all associated data.</div>
+    <div class="modal-footer">
+      <button class="btn-cancel" id="confirm-cancel">Cancel</button>
+      <button class="btn-confirm" id="confirm-yes" style="background:#f44336;color:#fff;">Delete</button>
+    </div>
+  </div>
+</div>
+
+<script src="assets/main.js"></script>
+</body>
+</html>
